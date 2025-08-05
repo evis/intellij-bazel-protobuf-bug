@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package example;
+
+import "google/protobuf/empty.proto";
+import "google/rpc/status.proto";
+
+message ExampleRequest {
+  string message = 1;
+}
+
+message ExampleResponse {
+  string result = 1;
+  google.rpc.Status status = 2;
+  google.protobuf.Empty empty = 3;
+} 

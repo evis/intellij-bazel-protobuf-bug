@@ -1,0 +1,4 @@
+# Bazel output directories
+bazel-*
+.idea
+MODULE.bazel.lock
